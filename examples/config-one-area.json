@@ -1,0 +1,92 @@
+{
+ "name": "Sam",
+ "year": 2027,
+ "start": "2026-12-28",
+ "backgrounds": [
+  {
+   "f": "japan",
+   "j": "#2a70b7",
+   "a": "#7aade1",
+   "sky": "#e1ebf4",
+   "base": "#212b36",
+   "z": 1.2,
+   "x": 50,
+   "y": 50,
+   "n": "Japan",
+   "hi": "Good morning",
+   "line": "Chureito Pagoda and Mount Fuji",
+   "by": "Spenser Sembrat",
+   "u": "vlUceP_3T6I"
+  },
+  {
+   "f": "kerala",
+   "j": "#70701a",
+   "a": "#d4d445",
+   "sky": "#f4f4e1",
+   "base": "#363621",
+   "z": 1.2,
+   "x": 50,
+   "y": 50,
+   "n": "Kerala",
+   "hi": "Good morning",
+   "line": "a houseboat on the backwaters",
+   "by": "Nature Photographer",
+   "u": "29ezCWtMtnM"
+  },
+  {
+   "f": "santorini",
+   "j": "#1e70c2",
+   "a": "#72ade9",
+   "sky": "#e1ebf4",
+   "base": "#212b36",
+   "z": 1.2,
+   "x": 50,
+   "y": 50,
+   "n": "Santorini",
+   "hi": "Good morning",
+   "line": "blue domes above the sea",
+   "by": "Frederic Neumann",
+   "u": "-MIzi3NOcQQ"
+  },
+  {
+   "f": "norway",
+   "j": "#1e70c3",
+   "a": "#71ade9",
+   "sky": "#e1ebf4",
+   "base": "#212b36",
+   "z": 1.2,
+   "x": 50,
+   "y": 50,
+   "n": "Norway",
+   "hi": "Good morning",
+   "line": "red cabins in the Lofoten Islands",
+   "by": "Benoit Deschasaux",
+   "u": "ut7XZMquCoU"
+  }
+ ],
+ "areas": [
+  "Work"
+ ],
+ "split": 70,
+ "knitting": false,
+ "calendar": false,
+ "hide": [
+  "you",
+  "vision"
+ ],
+ "words": {
+  "where": "Today: {name}, {line}.",
+  "ahead": "{day}: {name}, {line}.",
+  "done": "All done. {name} is yours today.",
+  "noun": "view",
+  "nouns": "views",
+  "week": "Your week of views",
+  "move": "Show me another"
+ },
+ "habits": [
+  {
+   "name": "Read 10 pages",
+   "icon": "book"
+  }
+ ]
+}
